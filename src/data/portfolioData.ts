@@ -191,6 +191,24 @@ export const skills: Skill[] = [
 export const experience: Experience[] = [
   {
     id: '1',
+    company: 'BHUMISETU HOLIDAYS PRIVATE LIMITED',
+    position: 'Network Support & Operations Intern',
+    location: 'Remote',
+    fixedDate: '2025 - 2026',
+    isCurrent: false,
+    badges: ['Internship'],
+    description: 'Assisted with basic network infrastructure monitoring, maintenance and troubleshooting, gaining practical exposure to LAN/WAN networking, network connectivity, system administration and IT infrastructure management.',
+    achievements: [
+      'Assisted with basic network infrastructure monitoring and maintenance.',
+      'Gained practical knowledge of LAN/WAN configuration, routers, switches and network connectivity.',
+      'Worked with IP addressing, DHCP, DNS and basic network troubleshooting.',
+      'Assisted in identifying and resolving internet connectivity, hardware and software issues.',
+      'Gained exposure to network monitoring tools, system administration and Linux fundamentals.',
+      'Developed an understanding of network security, firewall basics and IT infrastructure management.'
+    ]
+  },
+  {
+    id: '2',
     company: 'ZAP-Hosting',
     position: 'Official Brand Content Creator (YouTube & Social Media)',
     location: 'Remote',
@@ -205,11 +223,11 @@ export const experience: Experience[] = [
     ]
   },
   {
-    id: '2',
+    id: '3',
     company: 'Goan Traders',
     position: 'IT Support Associate & Sales',
     location: 'Goa, India', // <<-- EDIT THIS LOCATION IF NEEDED
-    fixedDate: '2022 - 2025', // <<-- EDIT THESE DATES
+    fixedDate: '2023 - 2025', // <<-- EDIT THESE DATES
     isCurrent: false,
     badges: ['Part-time'], // Custom badges
     description: 'Managed frontline sales operations while providing essential technical support to ensure seamless functioning of internal IT systems, inventory management, and point-of-sale (POS) equipment.',
@@ -221,7 +239,7 @@ export const experience: Experience[] = [
     ]
   },
   {
-    id: '3',
+    id: '4',
     company: 'Fluxatic Global UI/UX',
     position: 'Intern UI/UX Designer',
     location: 'India',
@@ -239,7 +257,7 @@ export const experience: Experience[] = [
     ]
   },
   {
-    id: '4',
+    id: '5',
     company: 'Gamerscord',
     position: 'Content Writer & Tech Blogger (Side Project)',
     location: 'Chandigarh Remote', // <<-- EDIT THIS LOCATION IF NEEDED
@@ -255,7 +273,7 @@ export const experience: Experience[] = [
     ]
   },
   {
-    id: '5',
+    id: '6',
     company: 'Zap-Hosting',
     position: 'Support Intern',
     location: 'Germany (Remote)',
@@ -270,7 +288,7 @@ export const experience: Experience[] = [
     ]
   },
   {
-    id: '6',
+    id: '7',
     company: 'Internship At Hexcoders',
     position: 'Web Development Intern',
     location: 'Goa, India',
@@ -286,7 +304,7 @@ export const experience: Experience[] = [
     ]
   },
   {
-    id: '7',
+    id: '8',
     company: 'Residential Network & Surveillance Infrastructure',
     position: 'Network & Security Systems Engineer',
     location: 'Goa, India',
