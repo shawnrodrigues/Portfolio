@@ -225,7 +225,7 @@ export const experience: Experience[] = [
     company: 'Fluxatic Global UI/UX',
     position: 'Intern UI/UX Designer',
     location: 'India',
-    fixedDate: '2024',
+    fixedDate: '2021',
     badges: ['Internship'],
     isCurrent: false, // Past internship, no badge
     description: 'Collaborated with the design team to create intuitive user interfaces for web and mobile applications. Focused on enhancing user experience through research, wireframing, and prototyping.',

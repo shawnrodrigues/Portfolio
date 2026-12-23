@@ -8,8 +8,7 @@ interface EducationProps {
 export default function Education({ education }: EducationProps) {
   const formatDate = (date: string | null) => {
     if (!date) return 'Present';
-    const d = new Date(date);
-    return d.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+    return date;
   };
 
   return (
